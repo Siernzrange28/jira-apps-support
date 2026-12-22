@@ -1,14 +1,17 @@
 # Support and privacy
 
-For four Jira apps built for Codegeist 2026: Empty Shelf, Where's My Ticket, One Reply and Waiting On Me.
+For five Jira apps built for Codegeist 2026: Empty Shelf, Where's My Ticket, One Reply, Waiting On Me and They Keep Asking.
 
 ## Support
 
 Open an issue here. Say which app, what you pressed and what you saw. Issues are public, so leave out names and customer details.
 
-## Privacy, for all four
+<a id="privacy-for-all-four"></a>
+
+## Privacy
 
 - Everything runs on Atlassian Forge. Nothing is sent to servers outside Atlassian.
+- They Keep Asking also uses AI. What the customer asked for, and the names on that project's list, go to Claude through Atlassian's own Forge LLM service. The other four use plain rules.
 - No analytics and no ads. Nothing is sold or shared.
 - The apps read your Jira so they can show you the page. Only what's listed below is saved, in Atlassian's own Forge storage, separately for each Jira site.
 - Comments, status changes and tickets the apps make are normal Jira activity. They stay in your Jira and follow its permissions.
@@ -37,6 +40,15 @@ Open an issue here. Say which app, what you pressed and what you saw. Issues are
 **Waiting On Me**
 - for each person who uses it, by account ID: what they hid or moved to tomorrow, how many things they cleared per day for the last 14 days, and what's needed for Undo. For a reply, that includes the words of the reply.
 - the ticket keys those belong to, but not the words in the tickets
+
+**They Keep Asking**
+- each ask: the words somebody typed, when, which of the three buttons, what the customer did, and the account ID of the person who logged it. No screen shows who logged what.
+- each item: its name, the price if somebody typed one, the answer, and its ticket key
+- how many times the AI ran that day
+
+## The try-it website
+
+The apps at https://jira-apps-88691130749.us-central1.run.app run in your own browser with made-up data. That site sets no cookies and has no analytics. It runs on Google Cloud, which keeps ordinary server logs.
 
 ## Pretend data
 
