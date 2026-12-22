@@ -48,7 +48,7 @@ Open an issue here. Say which app, what you pressed and what you saw. Issues are
 - how many times the AI ran that day
 
 **Won't Scan**
-- each box: the company, what was wrong, how many, when, and the account ID of the person who logged it. The app's screens don't show who logged what. After a few minutes these turn into daily totals with no account ID.
+- each box: the company, what was wrong, how many, when, and the account ID of the person who logged it. The app's screens don't show who logged what. The next time somebody opens the page, anything older than about ten minutes becomes a daily total with no account ID.
 - each company: its name, other ways people typed it, when somebody told them, and its Jira ticket keys
 - how many minutes one label takes to fix, if you change it
 - a photo goes on the Jira ticket. The app doesn't keep a copy.
