@@ -42,7 +42,7 @@ Open an issue here. Say which app, what you pressed and what you saw. Issues are
 - the ticket keys those belong to, but not the words in the tickets
 
 **They Keep Asking**
-- each ask: the words somebody typed, when, which of the three buttons, what the customer did, and the account ID of the person who logged it. No screen shows who logged what.
+- each ask: the words somebody typed, when, which of the three buttons, what the customer did, and the account ID of the person who logged it. The app's own screens don't show who logged what. In Jira, the first person is the ticket's reporter and the others who logged it are watchers.
 - each item: its name, the price if somebody typed one, the answer, and its ticket key
 - how many times the AI ran that day
 
