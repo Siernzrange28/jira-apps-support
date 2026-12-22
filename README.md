@@ -30,8 +30,8 @@ Open an issue here. Say which app, what you pressed and what you saw. Issues are
 - how long past requests of each kind took, for up to a day. No names, just the times.
 
 **One Reply**
-- each reply you send: the words, the name of the pile (the summary of one of its tickets), the ticket keys, the first name used in the greeting, and what happened on each ticket
-- the account ID and display name of the person who sent it, so they can take it back
+- each reply you send: the words, the name of the pile (the summary of one of its tickets), the ticket keys, and what happened on each ticket
+- the account ID of the person who sent it, so they can take it back. No names.
 - which tickets you put together or keep apart by hand
 
 **Waiting On Me**
